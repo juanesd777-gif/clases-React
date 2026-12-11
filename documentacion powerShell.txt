@@ -1,9 +1,18 @@
 para viajar a carpetas se usa los comandos cd: con la ubicacion de carpeta
-cd:c, cd: users
+cd: users
 
 abrir git bash en pantalla de escritorio.
 
 npm create vite@latest curso-react -- --template react
 
+se hace lo miismo con los comandos para crear e isntalar as dependencias de react slo que en la terminal
 
+abrimos en vs code y ejecutamos el npm i
+npm i
+
+luego  ejecutamos las dependicas de npm i react-router-dom
+ npm i react-router-dom
+
+para despues correr react con npm run dev
+npm run dev
 

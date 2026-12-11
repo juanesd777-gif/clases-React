@@ -1,0 +1,7 @@
+git config --local user.name "juanesd777- git"
+git config --local user.email "juanesd777@gmail.com"
+git add . 
+git commit -m"primer commit"
+git branch -M main
+git remote add origin https://github.com/juanesd777-gif/clases-React.git
+git push -u origin main

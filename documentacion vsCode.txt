@@ -4,7 +4,9 @@ segundo: crear el proyecto desde la teminal de un entorno de desarrollo:
 npm create vite@latest mi-app -- --template react
 
 tercero: ingresaf desde la trmnal hasta dnde se ubica el archivo , accednedo con el noombre y ruto de archivo(cd /user/carpeta/app/&ejemplo)
+uy luyego instalar las primeras dependecias
 cd mi-app
+npm i
 
 cuarto: instalar las dependencias que tiene base de recat.
 npm install
