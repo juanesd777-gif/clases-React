@@ -1,0 +1,7 @@
+abrimos los recursoso #src"
+y dentro de ella. ceramos 
+una carpeta llamda lecciones
+en ella creamos otraa subcarpetas nombradas en 
+02-primer-guion-componente y 03-jsx-variables
+
+------------------------------------------------------------
