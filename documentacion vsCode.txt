@@ -1,0 +1,31 @@
+primero: vcrear una carpeta dnde guardare,mos el proyecto-
+
+segundo: crear el proyecto desde la teminal de un entorno de desarrollo: 
+npm create vite@latest mi-app -- --template react
+
+tercero: ingresaf desde la trmnal hasta dnde se ubica el archivo , accednedo con el noombre y ruto de archivo(cd /user/carpeta/app/&ejemplo)
+cd mi-app
+
+cuarto: instalar las dependencias que tiene base de recat.
+npm install
+
+quinto: instalar el paquete de rutas
+npm i react-router-dom
+
+sexto: encender el servidor y abririr la aplicacion desde la forma que nos da en terminal: web/ ruta o en vista desde el entorno de desarrollo, mostrara cosas como el fornted
+npm run dev
+
+
+
+npm create vite@latest mi-app -- --template react
+cd mi-app
+npm install
+npm i react-router-dom
+npm run dev
+
+lluego presionar H+ enter para la ayuda de comandas y mostrar mas opciones del servidor
+H+u
+
+luego entre las opcines deberia estar "press u + enter to show server url"
+accionamos el comando para correr el servidor y copiar o selecionar la direccion local
+u+ enter

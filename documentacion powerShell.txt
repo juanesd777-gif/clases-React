@@ -1,0 +1,9 @@
+para viajar a carpetas se usa los comandos cd: con la ubicacion de carpeta
+cd:c, cd: users
+
+abrir git bash en pantalla de escritorio.
+
+npm create vite@latest curso-react -- --template react
+
+
+
