@@ -1,0 +1,66 @@
+
+.tarjeta{
+    padding: 1rem;
+    border: 2px solid #6fc8ff;
+    border-radius: 8px;
+}
+p{
+  /* Usa 'Press Start 2P' para estilo retro o 'Orbitron' para estilo moderno */
+  font-family: 'Orbitron', sans-serif;
+  font-size: 1rem;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  
+  /* Degradado de colores vibrantes */
+  background: linear-gradient(90deg, #00f2fe, #4facfe, #f093fb, #f5576c, #00f2fe);
+  background-size: 300% 300%;
+  
+  /* Recorta el fondo para que solo se vea dentro de las letras */
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  
+  /* Resplandor neón exterior */
+  filter: drop-shadow(0 0 10px rgba(79, 172, 254, 0.7));
+  
+  /* Animación fluida del color */
+  animation: flujoGamer 4s ease infinite;
+}
+
+/* Animación que mueve los colores constantemente */
+@keyframes flujoGamer {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+
+h2,h1{
+  font-family: monospace;
+  font-size: 40px;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  color: #00f7ff;
+  text-shadow: 0 0 10px #00f7ff, 2px 2px 0 #ff0055;
+  animation: cambiarColor 3s infinite alternate;
+}
+
+@keyframes cambiarColor {
+  from {
+    color: #00f7ff;
+    text-shadow: 0 0 10px #00f7ff, 2px 2px 0 #ff0055;
+  }
+  to {
+    color: #ff0055;
+    text-shadow: 0 0 10px #ff0055, 2px 2px 0 #00f7ff;
+  }
+}
+
+
